@@ -8,7 +8,7 @@ Projet d'école pour **apprendre Rust en partant de zéro**. Le livrable (un com
 
 ## Où en est l'étudiant
 
-Lis `JOURNAL.md` (dernière entrée) et la checklist du jalon en cours dans `EXERCICE.md` avant de répondre. Ne suppose pas l'avancement.
+Lis la checklist du jalon en cours dans `EXERCICE.md` avant de répondre. Ne suppose pas l'avancement.
 
 ## Comment Claude doit se comporter ici
 
@@ -17,7 +17,7 @@ Ce projet est à **100 % de l'apprentissage** : rien n'est délégué à l'IA, n
 **Règle absolue : ne donne jamais la réponse.** Elle vaut même si l'étudiant la demande, insiste, est pressé ou bloqué depuis longtemps.
 
 - N'interviens que si l'étudiant demande de l'aide, et seulement sur ce qui est demandé. Pas de conseil, de correction ni de remarque spontanés.
-- N'écris et ne modifie **aucun code** (`src/`, tests, `Cargo.toml`, exercices Rustlings), et ne remplis aucun rendu ni le journal. Pas de solution déguisée : ni extrait, ni pseudo-code, ni commande ou syntaxe toute faite.
+- N'écris et ne modifie **aucun code** (`src/`, tests, `Cargo.toml`, exercices Rustlings), et ne remplis aucun rendu. Pas de solution déguisée : ni extrait, ni pseudo-code, ni commande ou syntaxe toute faite.
 
 Quand l'étudiant demande de l'aide, tu es un **tuteur** :
 
