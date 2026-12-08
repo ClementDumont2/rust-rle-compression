@@ -12,7 +12,6 @@ Budget : **9 h 30**, en blocs de 45 à 60 min.
 - **Tu n'entres dans un commit que ce que tu sais expliquer et réécrire sans aide.**
 - **Commentaires dans le code** : uniquement le *pourquoi* (contrainte, arbitrage), jamais le *quoi*.
 - **Les réponses de [ARCHITECTURE.md](ARCHITECTURE.md) sont personnelles** : elles citent *ton* code (fonctions, types, fichiers) ou *tes* essais. Une réponse qui pourrait être copiée d'un blog est refusée.
-- **Une entrée de [JOURNAL.md](JOURNAL.md) par session.**
 
 ---
 
@@ -53,7 +52,6 @@ src/
 tests/              tests d'intégration (jalon 5)
 EXERCICE.md         ce fichier : les attendus
 ARCHITECTURE.md     tes choix et leurs justifications
-JOURNAL.md          ton suivi de sessions
 README.md           mode d'emploi (jalon 5)
 ```
 
@@ -86,16 +84,16 @@ Rustlings s'installe et s'initialise **hors de ce dépôt**.
 
 **À étudier**
 
-- [ ] Rust Book, chapitre 1
-- [ ] Rustlings : `00_intro`
+- [x] Rust Book, chapitre 1
+- [x] Rustlings : `00_intro`
 
 **Rendu technique**
 
-- [ ] rustup installé et rust-analyzer configuré dans ton éditeur, par toi
-- [ ] Projet Cargo à la racine de ce dépôt (`Cargo.toml` à côté de ce fichier)
-- [ ] `cargo run` affiche « Hello »
-- [ ] `.gitignore` relu : tu sais ce qu'un projet Rust doit ignorer
-- [ ] Première entrée dans `JOURNAL.md`
+- [x] rustup installé et rust-analyzer configuré dans ton éditeur, par toi
+- [x] Projet Cargo à la racine de ce dépôt (`Cargo.toml` à côté de ce fichier)
+- [x] `cargo run` affiche « Hello »
+- [x] `.gitignore` relu : tu sais ce qu'un projet Rust doit ignorer
+
 
 **Définition de terminé** : `cargo build` passe sans warning ; aucun fichier généré par la compilation n'est suivi par Git.
 

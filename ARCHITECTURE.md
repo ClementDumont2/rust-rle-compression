@@ -12,11 +12,11 @@ Règles :
 
 ### 0.1 Qu'est-ce que mon `.gitignore` exclut pour Rust, et que se passerait-il si je le versionnais ?
 
->
+> Gitignore exclu target et debug car ce sont des exécutables créé à la compilation, donc à ne pas versionner. Si on versionnais ces fichiers on aurait tout,le cache des versions dev de l'application et les builds de release dans le repo.
 
 ### 0.2 `Cargo.toml` et `Cargo.lock` : qui écrit quoi ? Est-ce que je versionne `Cargo.lock` pour ce projet, et pourquoi ?
 
->
+> Cargo.toml est écrit manuellement et sert pour spécifier les dépendances de l'application, le .lock est généré par Cargo et sert simplement à récupérer la version exacte des dépendances lors de la compilation. Cargo.lock est à versionner pour m'assurer d'avoir les bonnes versions des dépendances.
 
 ---
 
