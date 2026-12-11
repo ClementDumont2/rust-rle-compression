@@ -1,0 +1,64 @@
+{
+	// Place your rust-rle-compression workspace snippets here. Each snippet is defined under a snippet name and has a scope, prefix, body and 
+	// description. Add comma separated ids of the languages where the snippet is applicable in the scope field. If scope 
+	// is left empty or omitted, the snippet gets applied to all languages. The prefix is what is 
+	// used to trigger the snippet and the body will be expanded and inserted. Possible variables are: 
+	// $1, $2 for tab stops, $0 for the final cursor position, and ${1:label}, ${2:another} for placeholders. 
+	// Placeholders with the same ids are connected.
+	// Example:
+	// "Print to console": {
+	// 	"scope": "javascript,typescript",
+	// 	"prefix": "log",
+	// 	"body": [
+	// 		"console.log('$1');",
+	// 		"$2"
+	// 	],
+	// 	"description": "Log output to console"
+	// },
+	//
+	// You can also restrict snippets to specific files using include/exclude patterns:
+	// "Test snippet": {
+	// 	"scope": "javascript,typescript",
+	// 	"prefix": "test",
+	// 	"body": "test('$1', () => {\n\t$0\n});",
+	// 	"include": ["**/*.test.ts", "*.spec.ts"],
+	// 	"exclude": ["**/temp/*.ts"],
+	// 	"description": "Insert test block"
+	// }
+
+	"Rust": {
+		"scope": "markdown",
+		"prefix": "rust",
+		"body": [
+			"```rust",
+			"\t$0",
+			"```"
+		],
+		"description": "insère un bloc de code Rust"
+	},
+
+	"Image": {
+		"scope": "markdown",
+		"prefix": "img",
+		"body": "<img src='$0' width=''>",
+		"description": "Insère une image dans un fichier de markdown"
+	},
+	"Titre 1": {
+		"scope": "markdown",
+		"prefix": "titre 1",
+		"body": "# $0",
+		"description": "Insère un titre dans un fichier de markdown"
+	},
+	"Liste à puces": {
+		"scope": "markdown",
+		"prefix": "liste à puces",
+		"body": "- $0",
+		"description": "Insère un élément d'une liste à puces"
+	},
+	"Bold": {
+		"scope": "markdown",
+		"prefix": "bold",
+		"body": "**$0**",
+		"description": "Insère un élément en gras"
+	},
+}

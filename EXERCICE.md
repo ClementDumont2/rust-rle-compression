@@ -107,12 +107,12 @@ Rustlings s'installe et s'initialise **hors de ce dépôt**.
 
 **À étudier**
 
-- [ ] Rust Book, sections 3.1 à 3.5
+- [x] Rust Book, sections 3.1 à 3.5
 - [ ] Rust Book, chapitre 4 en entier, en redessinant sur papier les schémas pile / tas
 
 **Rendu technique**
 
-- [ ] Rustlings `01_variables`, `02_functions`, `03_if`
+- [x] Rustlings `01_variables`, `02_functions`, `03_if`
 - [ ] Rustlings `04_primitive_types`, `05_vecs`, `06_move_semantics`
 
 **Définition de terminé** : tu sais prédire si un petit extrait compile **avant** de le lancer (je t'en soumettrai 3 à l'audit).
